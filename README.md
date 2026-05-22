@@ -45,3 +45,4 @@ After Step 3 successfully fails:
 - Re-run the vulnerable PR's check; merge button should be hard-blocked.
 
 Close the test PR without merging.
+
