@@ -1,0 +1,9 @@
+# Suppress all advisories for one specific bad version of lodash.                                                                                                                                                                      
+  # Re-evaluates 2026-08-22.                                                                                                                                                                                                             
+  [[PackageOverrides]]                                                                                                                                                                                                                   
+  name = "lodash"                               
+  version = "4.17.4"                                                                                                                                                                                                                     
+  ecosystem = "npm"                                                                                                                                                                                                                      
+  ignore = true                                                                                                                                                                                                                          
+  effectiveUntil = 2026-08-22                                                                                                                                                                                                            
+  reason = "POC test: demonstrate full-package version-pinned suppression"
