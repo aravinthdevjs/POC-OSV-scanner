@@ -1,0 +1,10 @@
+{
+  "name": "osv-poc",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Sandbox for Layer 3 (OSV-scanner PR gate) POC",
+  "dependencies": {
+    "lodash": "4.17.21"
+  }
+}
+
